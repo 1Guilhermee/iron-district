@@ -1,0 +1,5 @@
+Self-hosted web fonts (latin subset, WOFF2), all under the SIL Open Font License 1.1 (https://openfontlicense.org):
+- Barlow Condensed 700, 800 — Copyright 2017 The Barlow Project Authors
+- Manrope 400–700 (variable) — Copyright 2018 The Manrope Project Authors
+- IBM Plex Mono 500 — Copyright © 2017 IBM Corp.
+Files taken from Google Fonts.
